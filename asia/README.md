@@ -1,2 +1,2 @@
-# ASIA
-[China](./china/README.md)
+## Japan
+- [Kyoto](japan/kyoto.md)
